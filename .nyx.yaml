@@ -19,4 +19,20 @@ releaseTypes:
       publishDraft: "false"
       publishPreRelease: "false"
       versionRangeFromBranchName: false
+    integration:
+      collapseVersions: true
+      collapsedVersionQualifier: '{{#sanitizeLower}}{{branch}}{{/sanitizeLower}}'
+      filterTags: ^({{configuration.releasePrefix}})?([0-9]\d*)\.([0-9]\d*)\.([0-9]\d*)(-(develop|development|integration|latest)(\.([0-9]\d*))?)$
+      gitCommit: "false"
+      gitPush: "true"
+      gitTag: "true"
+      gitTagNames: 
+        - "{{version}}"
+        - "latest"
+      matchBranches: ^(develop|development|integration|latest)$
+      matchWorkspaceStatus: CLEAN
+      publish: "true"
+      publishDraft: "false"
+      publishPreRelease: "false"
+      versionRangeFromBranchName: false
     
