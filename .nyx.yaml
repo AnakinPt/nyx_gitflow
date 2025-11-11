@@ -1,0 +1,22 @@
+resume: true
+stateFile: "build/.nyx-state.yml"
+preset: extended
+initialVersion: 0.0.0
+
+releaseTypes:
+  items: 
+    mainline:
+      collapseVersions: false
+      filterTags: ^({{configuration.releasePrefix}})?([0-9]\d*)\.([0-9]\d*)\.([0-9]\d*)$
+      gitCommit: "false"
+      gitPush: "true"
+      gitTag: "true"
+      gitTagNames: 
+        - "{{version}}"
+      matchBranches: ^(master|main)$
+      matchWorkspaceStatus: CLEAN
+      publish: "true"
+      publishDraft: "false"
+      publishPreRelease: "false"
+      versionRangeFromBranchName: false
+    
